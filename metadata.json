@@ -1,0 +1,6 @@
+{
+  "name": "Shree ji Unisex Salon",
+  "description": "Luxury hair, skin, bridal makeup, and grooming sanctuary in Indore, Madhya Pradesh with seamless online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
